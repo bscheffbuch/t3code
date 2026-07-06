@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/affaan-m/ECC/main/schemas/ecc-install-config.schema.json",
+  "version": 1,
+  "profile": "core",
+  "include": [
+    "capability:orchestration"
+  ],
+  "options": {
+    "sourceOfTruth": "Repo-level ECC model. Generate harness adapters with --target claude-project, antigravity, and gemini.",
+    "codex": "Use AGENTS.md bridge plus global Codex skills; do not overwrite ~/.codex/config.toml."
+  }
+}

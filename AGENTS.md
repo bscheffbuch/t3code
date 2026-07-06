@@ -51,3 +51,27 @@ Docs:
 - Codex-Monitor (Tauri, feature-complete, strong reference implementation): https://github.com/Dimillian/CodexMonitor
 
 Use these as implementation references when designing protocol handling, UX flows, and operational safeguards.
+
+## ECC Harness Baseline
+
+This repo uses ECC as repo-level harness source of truth.
+
+- Canonical install intent: `ecc-install.json`
+- Claude Code adapter: `.claude/`
+- Antigravity adapter: `.agent/`
+- Gemini adapter: `.gemini/`
+- Copilot bridge: `.github/copilot-instructions.md`
+
+Use project docs and code first, then ECC adapter guidance. For cross-project memory, query Syke with `syke memex`, `syke ask`, and `syke record`. For harness decisions, use installed `agentic-harness-patterns` skill.
+
+## ECC Harness Baseline
+
+This repo uses ECC as repo-level harness source of truth.
+
+- Canonical install intent: `ecc-install.json`
+- Claude Code adapter: `.claude/`
+- Antigravity adapter: `.agent/`
+- Gemini adapter: `.gemini/`
+- Copilot bridge: `.github/copilot-instructions.md`
+
+Use project docs and code first, then ECC adapter guidance. For cross-project memory, query Syke with `syke memex`, `syke ask`, and `syke record`. For harness decisions, use installed `agentic-harness-patterns` skill.

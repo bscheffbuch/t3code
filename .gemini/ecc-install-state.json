@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "ecc.install.v1",
+  "installedAt": "2026-06-08T12:39:40.165Z",
+  "target": {
+    "id": "gemini-project",
+    "target": "gemini",
+    "kind": "project",
+    "root": "/Users/tbscheffbuch/t3code-upstream/.gemini",
+    "installStatePath": "/Users/tbscheffbuch/t3code-upstream/.gemini/ecc-install-state.json"
+  },
+  "request": {
+    "profile": "core",
+    "modules": [],
+    "includeComponents": [
+      "capability:orchestration"
+    ],
+    "excludeComponents": [],
+    "legacyLanguages": [],
+    "legacyMode": false
+  },
+  "resolution": {
+    "selectedModules": [
+      "platform-configs"
+    ],
+    "skippedModules": [
+      "rules-core",
+      "agents-core",
+      "commands-core",
+      "hooks-runtime",
+      "workflow-quality",
+      "orchestration"
+    ]
+  },
+  "source": {
+    "repoVersion": "2.0.0-rc.1",
+    "repoCommit": null,
+    "manifestVersion": 1
+  },
+  "operations": [
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/Users/tbscheffbuch/.npm/_npx/d19cfa9f269ec8e9/node_modules/ecc-universal/.gemini/GEMINI.md",
+      "sourceRelativePath": ".gemini/GEMINI.md",
+      "destinationPath": "/Users/tbscheffbuch/t3code-upstream/.gemini/GEMINI.md",
+      "strategy": "sync-root-children",
+      "ownership": "managed",
+      "scaffoldOnly": false
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/Users/tbscheffbuch/.npm/_npx/d19cfa9f269ec8e9/node_modules/ecc-universal/mcp-configs/mcp-servers.json",
+      "sourceRelativePath": "mcp-configs/mcp-servers.json",
+      "destinationPath": "/Users/tbscheffbuch/t3code-upstream/.gemini/mcp-configs/mcp-servers.json",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/Users/tbscheffbuch/.npm/_npx/d19cfa9f269ec8e9/node_modules/ecc-universal/scripts/auto-update.js",
+      "sourceRelativePath": "scripts/auto-update.js",
+      "destinationPath": "/Users/tbscheffbuch/t3code-upstream/.gemini/scripts/auto-update.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/Users/tbscheffbuch/.npm/_npx/d19cfa9f269ec8e9/node_modules/ecc-universal/scripts/setup-package-manager.js",
+      "sourceRelativePath": "scripts/setup-package-manager.js",
+      "destinationPath": "/Users/tbscheffbuch/t3code-upstream/.gemini/scripts/setup-package-manager.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false
+    }
+  ]
+}
